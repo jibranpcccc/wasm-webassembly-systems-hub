@@ -1,5 +1,24 @@
 [
   {
+    "id": "wasm-webassembly-systems-hub-discord-11",
+    "title": "The Programmer's Hangout",
+    "platform": "Discord",
+    "category": "Software Engineering",
+    "memberCount": "220,000+ members",
+    "description": "A collaborative multi-language developer Discord covering architecture, algorithms, career advice, and live coding.",
+    "joinUrl": "https://discord.gg/programming",
+    "tags": [
+      "programming",
+      "multi-language",
+      "discord",
+      "career"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-30"
+  },
+  {
     "id": "wasm-webassembly-systems-hub-reddit-10",
     "title": "r/programming International",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-29"
   },
   {
@@ -834,24 +853,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-18"
-  },
-  {
-    "id": "wasm-webassembly-systems-hub-discord-11",
-    "title": "The Programmer's Hangout",
-    "platform": "Discord",
-    "category": "Software Engineering",
-    "memberCount": "220,000+ members",
-    "description": "A collaborative multi-language developer Discord covering architecture, algorithms, career advice, and live coding.",
-    "joinUrl": "https://discord.gg/programming",
-    "tags": [
-      "programming",
-      "multi-language",
-      "discord",
-      "career"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "wasm-webassembly-systems-hub-reddit-12",

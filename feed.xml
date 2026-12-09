@@ -4,10 +4,17 @@
     <title>WASM &amp; WebAssembly Systems Hub</title>
     <link>https://wasm-webassembly-systems-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 07:25:52 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:06:22 GMT</lastBuildDate>
     <atom:link href="https://wasm-webassembly-systems-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: Reactiflux Discord Community (Discord)</title>
+      <link>https://discord.gg/reactiflux</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/wasm-webassembly-systems-hub/#wasm-webassembly-systems-hub-discord-16-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:06:22 GMT</pubDate>
+      <description>Newly verified community added to WASM &amp; WebAssembly Systems Hub: The largest community of React, React Native, and full-stack JavaScript developers on Discord.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/javascript Global Hub (Reddit)</title>
       <link>https://www.reddit.com/r/javascript/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/wasm-webassembly-systems-hub/#wasm-webassembly-systems-hub-reddit-15-2026-12-08</guid>
@@ -173,13 +180,6 @@
       <link>https://discord.gg/linux</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/wasm-webassembly-systems-hub/#wasm-webassembly-systems-hub-discord-20261027-1-2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 06:06:42 GMT</pubDate>
-      <description>Newly verified community added to WASM &amp; WebAssembly Systems Hub: Real-time support server for Linux server administration, bash scripting, systemd configurations, and package management.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Linux Users Community Discord (Discord)</title>
-      <link>https://discord.gg/linux</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/wasm-webassembly-systems-hub/#wasm-webassembly-systems-hub-discord-20261027-1-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 06:06:35 GMT</pubDate>
       <description>Newly verified community added to WASM &amp; WebAssembly Systems Hub: Real-time support server for Linux server administration, bash scripting, systemd configurations, and package management.</description>
     </item>
   </channel>
